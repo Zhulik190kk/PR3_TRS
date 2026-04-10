@@ -1,0 +1,92 @@
+﻿<Window x:Class="Zavd3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Потоки і синхронізація"
+        Height="450" Width="700"
+        WindowStartupLocation="CenterScreen">
+    <Window.Resources>
+
+        <!-- Стиль кнопок -->
+        <Style TargetType="Button">
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="Padding" Value="8,4"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Background" Value="#E0E0E0"/>
+            <Setter Property="BorderBrush" Value="#888"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Cursor" Value="Hand"/>
+
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#CDE8FF"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+    </Window.Resources>
+
+    <Grid Margin="10">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Демонстрація потоків і синхронізації"
+                   FontSize="18"
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,10"/>
+
+        <Border Grid.Row="1"
+                BorderBrush="Gray"
+                BorderThickness="1"
+                CornerRadius="5"
+                Padding="5">
+
+            <ListBox x:Name="listBox1"/>
+        </Border>
+
+        <StackPanel Grid.Row="2"
+                    Orientation="Vertical"
+                    Margin="0,10,0,0">
+            
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Center"
+                        Margin="0,0,0,5">
+
+                <Button Content="2 потоки"
+                    Width="110"
+                    Background="#FFD6D6"
+                    Click="btn2Threads_Click"/>
+
+                <Button Content="3 потоки"
+                    Width="110"
+                    Background="#FFF3CD"
+                    Click="btn3Threads_Click"/>
+
+                <Button Content="N потоків"
+                    Width="110"
+                    Background="#D6EAF8"
+                    Click="btnNThreads_Click"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Center">
+
+                <Button Content="Lock (sync)"
+                    Width="120"
+                    Background="#D5F5E3"
+                    Click="btnLock_Click"/>
+
+                <Button Content="Очистити"
+                    Width="120"
+                    Background="#FADBD8"
+                    Click="btnClear_Click"/>
+            </StackPanel>
+
+        </StackPanel>
+
+    </Grid>
+</Window>

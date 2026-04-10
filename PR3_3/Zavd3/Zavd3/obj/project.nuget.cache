@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "syoebP1F0Xk=",
+  "success": true,
+  "projectFilePath": "/Users/danilamakovskiy/Desktop/PR3_3/Zavd3/Zavd3/Zavd3.csproj",
+  "expectedPackageFiles": [
+    "/Users/danilamakovskiy/.nuget/packages/microsoft.netcore.app.ref/8.0.25/microsoft.netcore.app.ref.8.0.25.nupkg.sha512",
+    "/Users/danilamakovskiy/.nuget/packages/microsoft.windowsdesktop.app.ref/8.0.25/microsoft.windowsdesktop.app.ref.8.0.25.nupkg.sha512",
+    "/Users/danilamakovskiy/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.25/microsoft.aspnetcore.app.ref.8.0.25.nupkg.sha512",
+    "/Users/danilamakovskiy/.nuget/packages/microsoft.netcore.app.host.osx-arm64/8.0.25/microsoft.netcore.app.host.osx-arm64.8.0.25.nupkg.sha512"
+  ],
+  "logs": []
+}

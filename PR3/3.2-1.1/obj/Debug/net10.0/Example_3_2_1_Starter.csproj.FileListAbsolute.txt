@@ -1,0 +1,14 @@
+/Users/danilamakovskiy/VSC/PR3/3.2-1.1/bin/Debug/net10.0/Example_3_2_1_Starter
+/Users/danilamakovskiy/VSC/PR3/3.2-1.1/bin/Debug/net10.0/Example_3_2_1_Starter.deps.json
+/Users/danilamakovskiy/VSC/PR3/3.2-1.1/bin/Debug/net10.0/Example_3_2_1_Starter.runtimeconfig.json
+/Users/danilamakovskiy/VSC/PR3/3.2-1.1/bin/Debug/net10.0/Example_3_2_1_Starter.dll
+/Users/danilamakovskiy/VSC/PR3/3.2-1.1/bin/Debug/net10.0/Example_3_2_1_Starter.pdb
+/Users/danilamakovskiy/VSC/PR3/3.2-1.1/obj/Debug/net10.0/Example_3_2_1_Starter.GeneratedMSBuildEditorConfig.editorconfig
+/Users/danilamakovskiy/VSC/PR3/3.2-1.1/obj/Debug/net10.0/Example_3_2_1_Starter.AssemblyInfoInputs.cache
+/Users/danilamakovskiy/VSC/PR3/3.2-1.1/obj/Debug/net10.0/Example_3_2_1_Starter.AssemblyInfo.cs
+/Users/danilamakovskiy/VSC/PR3/3.2-1.1/obj/Debug/net10.0/Example_3_2_1_Starter.csproj.CoreCompileInputs.cache
+/Users/danilamakovskiy/VSC/PR3/3.2-1.1/obj/Debug/net10.0/Example_3_2_1_Starter.dll
+/Users/danilamakovskiy/VSC/PR3/3.2-1.1/obj/Debug/net10.0/refint/Example_3_2_1_Starter.dll
+/Users/danilamakovskiy/VSC/PR3/3.2-1.1/obj/Debug/net10.0/Example_3_2_1_Starter.pdb
+/Users/danilamakovskiy/VSC/PR3/3.2-1.1/obj/Debug/net10.0/Example_3_2_1_Starter.genruntimeconfig.cache
+/Users/danilamakovskiy/VSC/PR3/3.2-1.1/obj/Debug/net10.0/ref/Example_3_2_1_Starter.dll
